@@ -3,6 +3,7 @@
 ### 1. The Routing Header which consists of 3 bytes
 
 SenderId, ReceiverId and PacketOption
+
 These correspond to the players ConnectionId
 After reading the routing header and determining that it should read the packets being received 
 it continues into the reading loop.
