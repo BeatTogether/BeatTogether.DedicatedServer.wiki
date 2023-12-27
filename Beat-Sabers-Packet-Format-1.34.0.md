@@ -4,9 +4,10 @@
 
 SenderId, ReceiverId and PacketOption
 
-These correspond to the players ConnectionId
+These correspond to the players ConnectionId.
 After reading the routing header and determining that it should read the packets being received 
 it continues into the reading loop.
+
 The following steps will be looped until there's no data left to read
 
 ### 2. The packet length 1 byte VarUInt
