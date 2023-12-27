@@ -15,6 +15,6 @@ The length is mainly required so we know how many bytes to skip past if we don't
 Afterwards we can start deserializing the packet or route it to the next client, 
 keeping in mind that we have to write a new routing header
 
-## 3. The packet type 1 byte
+### 3. The packet type 1 byte
 
 The this lets us know which type of packet we're dealing with so we know how to deserialize that data.
